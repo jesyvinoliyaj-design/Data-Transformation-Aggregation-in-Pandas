@@ -1,0 +1,7 @@
+Order_ID,Customer_ID,Product_Name,Category,Order_Amount,Quantity,Purchase_Date,City,Order_Value_Category
+201,101,Laptop,Electronics,1200,1,2025-01-05,New York,High
+202,102,Headphones,Accessories,150,2,2025-01-07,Los Angeles,Low
+203,103,Smartphone,Electronics,800,1,2025-01-10,Chicago,Medium
+204,101,Laptop,Electronics,1100,1,2025-01-12,New York,High
+205,104,Chair,Furniture,200,1,2025-01-15,Chicago,Low
+206,105,Monitor,Electronics,400,2,2025-01-20,Los Angeles,Low

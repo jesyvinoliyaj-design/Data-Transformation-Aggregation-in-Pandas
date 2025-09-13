@@ -1,0 +1,9 @@
+Customer_ID,Product,Category,Region,Price,Quantity,Date_of_Purchase,Discounted_Price,Region_Type,Total_Revenue
+101,Laptop,Electronics,New York,1000,1,2025-01-05,900.0,Urban,900.0
+102,Apple,Groceries,Los Angeles,2,10,2025-01-06,1.9,Urban,19.0
+103,Bread,Groceries,Chicago,3,5,2025-01-06,2.8499999999999996,Urban,14.249999999999998
+101,Headphones,Electronics,New York,150,2,2025-01-07,135.0,Urban,270.0
+104,Milk,Groceries,Houston,4,8,2025-01-08,3.8,Rural,30.4
+105,Tablet,Electronics,Los Angeles,400,1,2025-01-08,360.0,Urban,360.0
+102,Banana,Groceries,Chicago,1,12,2025-01-09,0.95,Urban,11.399999999999999
+103,Keyboard,Electronics,Houston,120,1,2025-01-10,108.0,Rural,108.0
